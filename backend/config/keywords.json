@@ -1,0 +1,34 @@
+{
+  "job_title": "AI应用开发工程师",
+  "keywords": {
+    "核心技术": {
+      "weight": 3,
+      "items": ["RAG", "Agent", "LLM", "GPT", "Claude", "LangChain", "知识库构建", "向量数据库", "Embedding", "Prompt Engineering"]
+    },
+    "编程语言": {
+      "weight": 2,
+      "items": ["Python", "TypeScript", "JavaScript", "Go", "Rust"]
+    },
+    "框架与工具": {
+      "weight": 2,
+      "items": ["FastAPI", "Django", "Flask", "Odoo", "Streamlit", "Gradio", "LangChain", "LlamaIndex"]
+    },
+    "云服务": {
+      "weight": 1,
+      "items": ["AWS", "Azure", "GCP", "OpenAI API", "Claude API", "LangSmith"]
+    },
+    "数据库": {
+      "weight": 1,
+      "items": ["PostgreSQL", "MongoDB", "Redis", "Pinecone", "Weaviate", "Milvus", "Qdrant"]
+    },
+    "工程能力": {
+      "weight": 1,
+      "items": ["Docker", "Kubernetes", "CI/CD", "Git", "微服务", "API设计"]
+    }
+  },
+  "scoring_rules": {
+    "excellent_threshold": 15,
+    "good_threshold": 10,
+    "average_threshold": 5
+  }
+}
